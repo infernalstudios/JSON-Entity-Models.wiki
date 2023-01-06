@@ -4,7 +4,7 @@ JEMs uses a strict folder structure for its Resource Packs. If your pack does no
 
 All models _must_ be located in the `assets/jsonentitymodels/geo` directory. From there, the folder system is as follows:
 
-```.../_entityName_/(adult|baby)/...)```
+```.../_entityName_/(adult|baby)/...```
 
 (adult|baby) indicates that both the `_entityName_/baby` and `_entityName_/adult` directories should exist. All mobs require at least one adult model (but the default mod ones will be used as a fallback if your pack does not include one). It is not necessary to include a file for baby models, but the folder should be included. If no baby models are supplied, an adult model will be used on the baby mob. Any subdirectories beyond the adult/baby directory are at your own discretion.
 
