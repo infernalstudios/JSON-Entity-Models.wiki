@@ -10,11 +10,11 @@ In order to render items, mobs must have two specific bones (one for each item).
 
 In order to render armor on your models, several bones are necessary. These bones have their own pivot point positioning. Each armor bone should contain a single, empty cube sized as suggested in its section below. If any more than a single cube is included in this bone, only the first cube will be used. Other armor bones can be, and in the case of the legs and feet probably will be, children of these bones. Note that the _size_ refers to the _cube_ size and the _pivot point position_ refers to the _bone's_ pivot point position.
 
-`armorhead` - Controls the helmet rendering; sized exactly to the head of your model; pivot point in the center of the base of the head.
-`armorbody` - Controls the chestplate rendering; sized exactly to the body of your model; pivot point at the center of the top of the body.
-`armorleftarm` and `armorrightarm` - Control the shoulder pad rendering; sized exactly to the arms of your model; pivot point in the center of the width of the body, centered on the arm, 2 voxels below the top of the arm.
-`armorpelvis` - Controls the leggings' pelvis rendering; sized exactly to the body of your model; pivot point **...** TBD.
-`armorleftleg` and `armorrightleg` - Control the legging rendering; sized exactly to the _full_ leg of your model; pivot point in the center of the top of the leg.
-`armorleftfoot` and `armorrightfoot` - Control the boot rendering; sized exactly to the _full_ leg of your model; pivot point in the center of the top of the leg.
+* `armorhead` - Controls the helmet rendering; sized exactly to the head of your model; pivot point in the center of the base of the head.
+* `armorbody` - Controls the chestplate rendering; sized exactly to the body of your model; pivot point at the center of the top of the body.
+* `armorleftarm` and `armorrightarm` - Control the shoulder pad rendering; sized exactly to the arms of your model; pivot point in the center of the width of the body, centered on the arm, 2 voxels below the top of the arm.
+* `armorpelvis` - Controls the leggings' pelvis rendering; sized exactly to the body of your model; pivot point **...** TBD.
+* `armorleftleg` and `armorrightleg` - Control the legging rendering; sized exactly to the _full_ leg of your model; pivot point in the center of the top of the leg.
+* `armorleftfoot` and `armorrightfoot` - Control the boot rendering; sized exactly to the _full_ leg of your model; pivot point in the center of the top of the leg.
 
 If all of these bones are included and positioned correctly, your model will automatically render any armor that it is wearing.
