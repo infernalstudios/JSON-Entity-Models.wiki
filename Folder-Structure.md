@@ -32,4 +32,4 @@ As before, the _modelName_ must exactly match that of the model file which this 
 
 # Variants
 
-Adding variants is as simple as adding additional files. If you have more than one model file in any entity's adult or baby folder, those additional models will be used as alternative variants. Since textures and animations are model dependent, texture and animation variants are created by placing additional files in the corresponding model folder within the animation or texture directory. The system will handle the rest!
+Adding variants is as simple as adding additional files. If you have more than one model file in any entity's adult or baby folder, those additional models will be used as alternative variants. Since textures and animations are model dependent, texture and animation variants are created by placing additional files in the corresponding model folder within the texture or animation directory. The system will handle the rest!
