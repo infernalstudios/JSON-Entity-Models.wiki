@@ -2,6 +2,8 @@ The majority of model design is entirely up to the user. The only thing worth no
 
 There are two special features of JEMs models that are important: Item Rendering and Armor Rendering. In order for your models to render held items in their hands or armor on their bodies, specially-named bones must be included in your model as detailed in the following sections.
 
+In this section, an important note is that, in Blockbench, the folders in a model correspond to what is referred to as bones and the cubes are referred to as cubes. The names of the folders/bones are what is important. The names of cubes do not matter.
+
 # Item Rendering
 
 In order to render items, mobs must have two specific bones (one for each item). The right hand item must be a bone named `rightitem`. This bone should be a child of your arm bone to make sure that the item follows any animations, though this is not required. Similarly, the left hand item must be a bone named `leftitem`. Again, it is suggested that this be a child bone of your arm. Once these bones are added, item rendering will be handled automatically in-game for any items the mobs hold. If you want to tweak the positioning of these items, simply move the positions of these item bones.
