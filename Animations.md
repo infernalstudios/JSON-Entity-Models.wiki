@@ -1,5 +1,8 @@
 Animation names in JEMs are important. If your animation names do not match the expected names, your animations will not run. This page will describe the general animations that are included for all mobs as well as specific animations for every mob that has extra animations beyond these shared ones.
 
+Format on this page:<br>
+* `animationName`, length of animation in ticks (20 ticks per second) or "loop" if a looping animation - Description of when animation plays
+
 # All Mob Animations
 
 * `death` - Animates the mob dying (replaces the Vanilla falling over animation)
