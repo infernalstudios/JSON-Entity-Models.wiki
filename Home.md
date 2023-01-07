@@ -4,6 +4,8 @@ This wiki will detail the important formatting details for a Resource Pack to wo
 
 In addition, this mod uses GeckoLib to support its models and animations. As such, you may find the GeckoLib wiki to be helpful for extra information. You can find the GeckoLib wiki [here](https://github.com/bernie-g/geckolib/wiki).
 
+For general help with creating Resource Packs, [this](https://minecraft.fandom.com/wiki/Resource_pack#Java_Edition) link may be useful!
+
 The currently supported mobs are:
 * Zombie
 * Skeleton
