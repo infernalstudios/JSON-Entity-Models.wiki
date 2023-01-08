@@ -36,9 +36,32 @@ Format on this page:<br>
 
 * `swell`, 30 ticks - Animates when the Creeper is swelling up to explode
 
+# Enderman Animations
+
+* `scream`, loop - Animates when the Enderman is targeting a player (in Vanilla it opens its mouth)
+* `scream_run`, loop - Animates when the Enderman is chasing a target
+
 # Iron Golem Animations
 
 * `attack`, 10 ticks - Animates when the Iron Golem attacks an entity
 * `attack_hurt`, 10 ticks - Animates when the Iron Golem is attacking and hurt; same as `hurt` minus the bones `attack` controls
 * `attack_idle`, loop - Animates when the Iron Golem is attacking and idle; same as `idle` minus the bones `attack` controls
 * `attack_walk`, loop - Animates when the Iron Golem is attacking and walking; same as `walk` minus the bones `attack` controls
+
+# Cow Animations
+
+* `sprint`, loop - Animates when the Cow is running away from being damaged
+
+# Pig Animations
+
+* `sprint`, loop - Animates when the Pig is running away from being damaged
+
+# Sheep Animations
+
+* `sprint`, loop - Animates when the Sheep is running away from being damaged
+* `graze`, 40 ticks - Animates when the Sheep eats grass
+
+# Chicken Animations
+
+* `sprint`, loop - Animates when the Chicken is running away from being damaged
+* `flap`, loop - Animates when the Chicken is falling
