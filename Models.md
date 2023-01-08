@@ -15,7 +15,7 @@ In order to render armor on your models, several bones are necessary. These bone
 * `armorhead` - Controls the helmet rendering; sized exactly to the head of your model; pivot point in the center of the base of the head.
 * `armorbody` - Controls the chestplate rendering; sized exactly to the body of your model; pivot point at the center of the top of the body.
 * `armorleftarm` and `armorrightarm` - Control the shoulder pad rendering; sized exactly to the arms of your model; pivot point in the center of the width of the body, centered on the arm, 2 voxels below the top of the arm.
-* `armorpelvis` - Controls the leggings' pelvis rendering; sized exactly to the body of your model; pivot point **...** TBD.
+* `armorpelvis` - Controls the leggings' pelvis rendering; sized exactly to the body of your model; pivot point at the center of the top of the body.
 * `armorleftleg` and `armorrightleg` - Control the legging rendering; sized exactly to the _full_ leg of your model; pivot point in the center of the top of the leg.
 * `armorleftfoot` and `armorrightfoot` - Control the boot rendering; sized exactly to the _full_ leg of your model; pivot point in the center of the top of the leg.
 
