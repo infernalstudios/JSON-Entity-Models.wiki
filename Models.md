@@ -20,3 +20,7 @@ In order to render armor on your models, several bones are necessary. These bone
 * `armorleftfoot` and `armorrightfoot` - Control the boot rendering; sized exactly to the _full_ leg of your model; pivot point in the center of the top of the leg.
 
 If all of these bones are included and positioned correctly, your model will automatically render any armor that it is wearing.
+
+# Sheep Models
+
+Sheep are another special case of models that have specific bones associated with them. Sheep must have bones with names starting with "wool." These bones will be hidden when the sheep is sheared and are also the bones that will be colored on the texture to the color of the sheep. All children bones of these bones will also be treated as wool and colored and hidden as such, so make sure to make only other wool bones the child of any bone with a name beginning with "wool." If no wool bones are included, the model will still work, but the sheep will have no appearance difference for being sheared and will not be colored to match the colored wool that it drops.
