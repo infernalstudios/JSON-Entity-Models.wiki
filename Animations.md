@@ -9,7 +9,7 @@ Format on this page:<br>
 * `hurt`, 10 ticks - Animates when the mob takes damage
 * `idle`, loop - Animates while the mob is standing still
 * `walk`, loop - Animates while the mob is moving on land
-* `swim`, loop - Animates while the mob is moving on water
+* `swim`, loop - Animates while the mob is in water
 
 # Zombie Animations
 
