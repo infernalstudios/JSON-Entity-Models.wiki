@@ -9,7 +9,7 @@ Format on this page:<br>
 * `hurt`, 10 ticks - Animates when the mob takes damage
 * `idle`, loop - Animates while the mob is standing still
 * `walk`, loop - Animates while the mob is moving on land
-* `swim`, loop - Animates while the mob is in water
+* `swim`, loop - Animates while the mob is in water (all mobs excluding Zombie, Skeleton, and Iron Golem)
 
 # Zombie Animations
 
@@ -17,6 +17,7 @@ Format on this page:<br>
 * `aggressive_hurt`, 10 ticks - Animates when the Zombie is aggressive and hurt; doesn't control any of the bones that `aggressive` does so that they can play at the same time; essentially the `hurt` animation minus any bones that `aggressive` controls
 * `aggressive_idle`, loop - Animates when the Zombie is aggressive and idle; same as `idle` minus the bones that `aggressive` controls
 * `aggressive_walk`, loop - Animates when the Zombie is aggressive and walking; same as `walk` minus the bones that `aggressive` controls
+* `sink`, loop - Animates when the Zombie is in water
 
 # Skeleton Animations
 
