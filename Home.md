@@ -12,3 +12,4 @@ The currently supported mobs are:
 * Spider
 * Creeper
 * Iron Golem
+* Sheep
