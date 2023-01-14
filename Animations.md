@@ -48,7 +48,8 @@ Format on this page:<br>
 * `attack_hurt`, 10 ticks - Animates when the Iron Golem is attacking and hurt; same as `hurt` minus the bones `attack` controls
 * `attack_idle`, loop - Animates when the Iron Golem is attacking and idle; same as `idle` minus the bones `attack` controls
 * `attack_walk`, loop - Animates when the Iron Golem is attacking and walking; same as `walk` minus the bones `attack` controls
-* `offer_flower`, loop (max length 400 ticks) - Animates when the Iron Golem is holding out a poppy
+* `start_offer_flower`, max length 400 ticks - Animates when the Iron Golem is starts holding out a poppy
+* `offer_flower_loop`, loop - Animates while the Iron Golem continues to hold out a poppy; chained animation after `start_offer_flower`
 
 # Cow Animations
 
