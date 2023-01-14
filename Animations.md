@@ -8,7 +8,7 @@ Format on this page:<br>
 * `death`, 20 ticks - Animates the mob dying (replaces the Vanilla falling over animation)
 * `hurt`, 10 ticks - Animates when the mob takes damage
 * `idle`, loop - Animates while the mob is standing still
-* `walk`, loop - Animates while the mob is moving on land
+* `walk`, loop - Animates while the mob is moving on land (all mobs excluding Spider, which has its own variants)
 * `swim`, loop - Animates while the mob is in water (all mobs excluding Zombie, Skeleton, and Iron Golem)
 
 # Zombie Animations
