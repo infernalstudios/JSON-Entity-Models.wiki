@@ -1,5 +1,7 @@
 JEMs uses a strict folder structure for its Resource Packs. If your pack does not adhere to this structure, it will not work as intended. The following sections will detail each of the structures for Models, Textures, and Animations.
 
+If you don't want to read all of this, you can scroll down to see an example.
+
 # Models
 
 All models _must_ be located in the `assets/jsonentitymodels/geo/<modid>` directory. From there, the folder system is as follows:
@@ -67,7 +69,7 @@ Adding variants is as simple as adding additional files. If you have more than o
     <li>
       <details>
         <summary>
-          <code>textures/&lt;entityname&gt;/&lt;modid&gt;</code>
+          <code>textures/entity/&lt;modid&gt;/$lt;entityname$gt;</code>
         </summary>
         <ul>
           <li>
