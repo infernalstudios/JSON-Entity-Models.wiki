@@ -6,10 +6,13 @@ In addition, this mod uses GeckoLib to support its models and animations. As suc
 
 For general help with creating Resource Packs, [this](https://minecraft.fandom.com/wiki/Resource_pack#Java_Edition) link may be useful!
 
-The currently supported mobs are:
+<details>
+<summary>The currently supported mobs:</summary>
+
 * Zombie
 * Skeleton
 * Spider
 * Creeper
 * Iron Golem
 * Sheep
+</details>
