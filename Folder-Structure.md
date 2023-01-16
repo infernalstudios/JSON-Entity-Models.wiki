@@ -67,7 +67,7 @@ Adding variants is as simple as adding additional files. If you have more than o
     <li>
       <details>
         <summary>
-          <code>textures/&lt;modid&gt;/&lt;entityname&gt;</code>
+          <code>textures/&lt;entityname&gt;/&lt;modid&gt;</code>
         </summary>
         <ul>
           <li>
