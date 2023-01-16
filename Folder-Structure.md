@@ -1,6 +1,6 @@
 JEMs uses a strict folder structure for its Resource Packs. If your pack does not adhere to this structure, it will not work as intended. The following sections will detail each of the structures for Models, Textures, and Animations.
 
-If you don't want to read all of this, you can scroll down to see an example.
+If you don't want to read all of this, you can [scroll down](#example) to see an example.
 
 # Models
 
