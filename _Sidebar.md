@@ -1,4 +1,3 @@
-
 [About](https://github.com/infernalstudios/JSON-Entity-Models/wiki)
 <details>
 <summary>The Basics</summary>
