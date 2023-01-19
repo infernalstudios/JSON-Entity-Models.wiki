@@ -15,4 +15,5 @@ For general help with creating Resource Packs, [this](https://minecraft.fandom.c
 * Creeper
 * Iron Golem
 * Sheep
+* Pig
 </details>
