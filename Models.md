@@ -21,7 +21,11 @@ Note that these names are just the default, base bones. Any bones that start wit
 * `armorleftleg` and `armorrightleg` - Control the legging rendering; sized exactly to the _full_ leg of your model; pivot point in the center of the top of the leg.
 * `armorleftfoot` and `armorrightfoot` - Control the boot rendering; sized exactly to the _full_ leg of your model; pivot point in the center of the top of the leg.
 
-If all of these bones are included and positioned correctly, your model will automatically render any armor that it is wearing.
+If all of these bones are included and positioned correctly, your model will automatically render any armor that it is wearing. It is important to note that these pivot point suggestions are for a bipedal model. More complex, or unusual, models will require a bit more experimentation to get functioning.
+
+# Head Rotation
+
+In order to have the mob rotate its head to look around, the model must contain a bone named "head." This bone cannot have any rotations applied to it, or the head will rotate incorrectly when looking around.
 
 # Sheep Models
 
