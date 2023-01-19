@@ -6,8 +6,10 @@ In addition, this mod uses GeckoLib to support its models and animations. As suc
 
 For general help with creating Resource Packs, [this](https://minecraft.fandom.com/wiki/Resource_pack#Java_Edition) link may be useful!
 
+By default, any mob from Vanilla or any mod can be altered through a Resource Pack using JEMs. Only the 5 "All Mobs" animations are supported by default. Gradually, we will support extra animations and features on specific mobs. The list below will be updated as those mobs are supported and information will be added to the relevant pages.
+
 <details>
-<summary>The currently supported mobs:</summary>
+<summary>The current mobs with extra support:</summary>
 
 * Zombie
 * Skeleton
