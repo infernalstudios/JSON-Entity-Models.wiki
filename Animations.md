@@ -42,6 +42,9 @@ Format on this page:<br>
 * `scream_start`, no specific time limit - Animates when the Enderman starts targeting a player (in Vanilla it opens its mouth); chains into `scream_loop`
 * `scream_loop`, loop - Animates when the Enderman continues targeting a player; chained after `scream_start`
 * `scream_run`, loop - Animates when the Enderman is chasing a target
+* `hold_block`, loop - Animates when the Enderman is holding a block
+* `hold_block_walk`, loop - Animates when the Enderman is holding a block and walking; same as `walk` minus the bones `hold_block` controls
+* `hold_block_idle`, loop - Animates when the Enderman is holding a block and standing still; same as `idle` minus the bones `hold_block` controls
 
 # Iron Golem Animations
 
