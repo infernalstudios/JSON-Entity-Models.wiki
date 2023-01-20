@@ -44,6 +44,7 @@ Format on this page:<br>
 * `scream_run`, loop - Animates when the Enderman is chasing a target
 * `hold_block`, loop - Animates when the Enderman is holding a block
 * `hold_block_walk`, loop - Animates when the Enderman is holding a block and walking; same as `walk` minus the bones `hold_block` controls
+* `hold_block_scream_run`, loop - Animates when the Enderman is holding a block and chasing a target; same as `scream_run` minus the bones `hold_block` controls
 * `hold_block_idle`, loop - Animates when the Enderman is holding a block and standing still; same as `idle` minus the bones `hold_block` controls
 
 # Iron Golem Animations
