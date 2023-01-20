@@ -9,7 +9,7 @@ Format on this page:<br>
 * `hurt`, 10 ticks - Animates when the mob takes damage
 * `idle`, loop - Animates while the mob is standing still
 * `walk`, loop - Animates while the mob is moving on land (all mobs excluding Spider, which has its own variants)
-* `swim`, loop - Animates while the mob is in water (all mobs excluding Zombie, Skeleton, and Iron Golem)
+* `swim`, loop - Animates while the mob is in water (all mobs excluding Zombie, Skeleton, Enderman, and Iron Golem)
 
 # Zombie Animations
 
@@ -39,7 +39,8 @@ Format on this page:<br>
 
 # Enderman Animations
 
-* `scream`, loop - Animates when the Enderman is targeting a player (in Vanilla it opens its mouth)
+* `scream_start`, no specific time limit - Animates when the Enderman starts targeting a player (in Vanilla it opens its mouth); chains into `scream_loop`
+* `scream_loop`, loop - Animates when the Enderman continues targeting a player; chained after `scream_start`
 * `scream_run`, loop - Animates when the Enderman is chasing a target
 
 # Iron Golem Animations
