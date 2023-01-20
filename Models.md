@@ -30,3 +30,7 @@ In order to have the mob rotate its head to look around, the model must contain 
 # Sheep Models
 
 Sheep are another special case of models that have specific bones associated with them. Sheep must have bones with names starting with "wool." These bones will be hidden when the sheep is sheared and are also the bones that will be colored on the texture to the color of the sheep. All children bones of these bones will also be treated as wool and colored and hidden as such, so make sure to make only other wool bones the child of any bone with a name beginning with "wool." If no wool bones are included, the model will still work, but the sheep will have no appearance difference for being sheared and will not be colored to match the colored wool that it drops.
+
+# Enderman Blocks
+
+In order to have Enderman render the blocks they pick up, your model must have a bone titled `block`. From there, the rendering will be handled automatically.
