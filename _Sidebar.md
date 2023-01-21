@@ -1,5 +1,5 @@
 # Table of Contents
-[About](https://github.com/infernalstudios/JSON-Entity-Models/wiki)
+<h3><a href="https://github.com/infernalstudios/JSON-Entity-Models/wiki">About</h3>
 <details>
 <summary>The Basics</summary>
     <ul>
