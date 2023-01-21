@@ -15,7 +15,10 @@ By default, any mob from Vanilla or any mod can be altered through a Resource Pa
 * Skeleton
 * Spider
 * Creeper
+* Enderman
 * Iron Golem
 * Sheep
 * Pig
+* Chicken
+* Cow
 </details>
