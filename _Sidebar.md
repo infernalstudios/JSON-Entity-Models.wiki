@@ -10,4 +10,4 @@
     </ul>
 </details>
 
-<h3><a href="https://github.com/infernalstudios/JSON-Entity-Models/wiki/Resource-Packs-for-JEMs">Resource Packs for JEMs</a></h3>
+<h3><a href="https://github.com/infernalstudios/JSON-Entity-Models/wiki/Resource-Packs-for-JEMs">Resource Packs for JEMs</a></h3><br/>
