@@ -10,7 +10,7 @@ All models _must_ be located in the `assets/jsonentitymodels/geo/<modid>` direct
 .../<entityName>/(adult|baby)/...
 ```
 
-The <modid> is the mod that this entity comes from. In the case of Vanilla mobs, this is simply "minecraft." The <entityName> should be the name of the entity in registry. Typically, this is given by the name of the mob in all lowercase with any spaces replaced by underscores (i.e. "creeper," "iron_golem," etc.). (adult|baby) indicates that both the `<entityName>/baby` and `<entityName>/adult` directories can exist. All mobs require at least one adult model in the adult directory if you include the entity folder. It is not necessary to include a file or folder for baby models. If no baby models are supplied, an adult model will be used on the baby mob, but sized down by 50%. Any subdirectories beyond the adult/baby directory are at your own discretion. If you make a folder for an entity, there must be a model in it or the mod will crash. To not include any changes to a mob, simply do not include a folder for it.
+The \<modid\> is the mod that this entity comes from. In the case of Vanilla mobs, this is simply "minecraft." The \<entityName\> should be the name of the entity in registry. Typically, this is given by the name of the mob in all lowercase with any spaces replaced by underscores (i.e. "creeper," "iron_golem," etc.). (adult|baby) indicates that both the `<entityName>/baby` and `<entityName>/adult` directories can exist. All mobs require at least one adult model in the adult directory if you include the entity folder. It is not necessary to include a file or folder for baby models. If no baby models are supplied, an adult model will be used on the baby mob, but sized down by 50%. Any subdirectories beyond the adult/baby directory are at your own discretion. If you make a folder for an entity, there must be a model in it or the mod will crash. To not include any changes to a mob, simply do not include a folder for it.
 
 # Textures
 
@@ -20,7 +20,7 @@ Similar to Vanilla Resource Packs, textures must be located in the `assets/jsone
 .../<entityName>/(adult|baby)/<modelName>/...
 ```
 
-The <modelName> must **_exactly_** match the name of the model file this texture is for, excluding the `.geo.json` ending. Any subdirectories below the defined structure can be used at your own discretion. All models must have at least one texture, or the mod will crash.
+The \<modelName\> must **_exactly_** match the name of the model file this texture is for, excluding the `.geo.json` ending. Any subdirectories below the defined structure can be used at your own discretion. All models must have at least one texture, or the mod will crash.
 
 # Animations
 
@@ -30,7 +30,7 @@ The animation folder structure is very similar to the structure for textures. An
 .../<entityName>/(adult|baby)/<modelName>/...
 ```
 
-As before, the <modelName> must exactly match that of the model file which this animation file is to apply to. Again, any subdirectories are at your discretion. All models must have at least one animation file, or the mod will crash.
+As before, the \<modelName\> must exactly match that of the model file which this animation file is to apply to. Again, any subdirectories are at your discretion. All models must have at least one animation file, or the mod will crash.
 
 # Variants
 
