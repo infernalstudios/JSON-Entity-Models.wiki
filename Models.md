@@ -16,7 +16,7 @@ Note that these names are just the default, base bones. Any bones that start wit
 
 * `armorhead` - Controls the helmet rendering; sized exactly to the head of your model; pivot point in the center of the base of the head.
 * `armorbody` - Controls the chestplate rendering; sized exactly to the body of your model; pivot point at the center of the top of the body.
-* `armorleftarm` and `armorrightarm` - Control the shoulder pad rendering; sized exactly to the arms of your model; pivot point in the center of the width of the body, centered on the arm, 2 voxels below the top of the arm.
+* `armorleftarm` and `armorrightarm` - Control the shoulder pad rendering; sized exactly to the arms of your model; pivot point is complex, but covered on the [GeckoLib Wiki](https://github.com/bernie-g/geckolib/wiki/Item-Armor-Rendering#arm-pivot-points)
 * `armorpelvis` - Controls the leggings' pelvis rendering; sized exactly to the body of your model; pivot point at the center of the top of the body.
 * `armorleftleg` and `armorrightleg` - Control the legging rendering; sized exactly to the _full_ leg of your model; pivot point in the center of the top of the leg.
 * `armorleftfoot` and `armorrightfoot` - Control the boot rendering; sized exactly to the _full_ leg of your model; pivot point in the center of the top of the leg.
