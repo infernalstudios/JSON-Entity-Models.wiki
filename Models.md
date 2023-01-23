@@ -14,6 +14,8 @@ In order to render armor on your models, several bones are necessary. These bone
 
 Note that these names are just the default, base bones. Any bones that start with these names (e.g. "armorhead2") will count as a second rendering of the armor piece. This will allow you to put multiple copies of any armor piece on a mob (e.g. a 4-legged mob with 2 left and 2 right leg armor pieces, a multi-headed mob with a armorhead piece for each head, etc.).
 
+**Note**: Rotations should not be applied to armor bones directly. Instead, create an empty parent bone and rotate that. Rotations applied to armor bones will cause strange behavior on the scaling and positioning of the armor.
+
 * `armorhead` - Controls the helmet rendering; sized exactly to the head of your model; pivot point in the center of the base of the head.
 * `armorbody` - Controls the chestplate rendering; sized exactly to the body of your model; pivot point at the center of the top of the body.
 * `armorleftarm` and `armorrightarm` - Control the shoulder pad rendering; sized exactly to the arms of your model; pivot point is complex, but covered on the [GeckoLib Wiki](https://github.com/bernie-g/geckolib/wiki/Item-Armor-Rendering#arm-pivot-points)
