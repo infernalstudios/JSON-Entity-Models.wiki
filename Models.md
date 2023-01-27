@@ -1,4 +1,4 @@
-The majority of model design is entirely up to the user. The only thing worth noting about general models is that this mod is handled entirely on the client side. As such, things like hitboxes will not be changed from what they are in Vanilla. You should do your best to keep this in mind when designing models and try to keep them constrained to the vanilla sizes.
+The majority of model design is entirely up to the user. There is only one required bone for any model, named `head`. This is covered lower in the [Head Rotations](https://github.com/infernalstudios/JSON-Entity-Models/wiki/Models#head-rotation) Section. The only thing worth noting about general models is that this mod is handled entirely on the client side. As such, things like hitboxes will not be changed from what they are in Vanilla. You should do your best to keep this in mind when designing models and try to keep them constrained to the vanilla sizes.
 
 There are two special features of JEMs models that are important: Item Rendering and Armor Rendering. In order for your models to render held items in their hands or armor on their bodies, specially-named bones must be included in your model as detailed in the following sections.
 
@@ -27,7 +27,7 @@ If all of these bones are included and positioned correctly, your model will aut
 
 # Head Rotation
 
-In order to have the mob rotate its head to look around, the model must contain a bone named "head." This bone cannot have any rotations applied to it, or the head will rotate incorrectly when looking around.
+In order to have the mob rotate its head to look around, the model must contain a bone named "head." This bone cannot have any rotations applied to it, or the head will rotate incorrectly when looking around. Without this bone, the model will crash the game.
 
 # Sheep Models
 
