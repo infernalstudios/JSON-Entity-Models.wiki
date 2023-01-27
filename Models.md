@@ -2,7 +2,7 @@ The majority of model design is entirely up to the user. There is only one requi
 
 There are two special features of JEMs models that are important: Item Rendering and Armor Rendering. In order for your models to render held items in their hands or armor on their bodies, specially-named bones must be included in your model as detailed in the following sections.
 
-In this section, an important note is that, in Blockbench, the folders in a model correspond to what is referred to as bones and the cubes are referred to as cubes. The names of the folders/bones are what is important. The names of cubes do not matter.
+In this section, an important note is that, in Blockbench, the folders in a model correspond to what is referred to as bones and the cubes are referred to as cubes. The names of the folders/bones are what is important. The names of cubes do not matter. Specific, required names are case sensitive.
 
 # Item Rendering
 
