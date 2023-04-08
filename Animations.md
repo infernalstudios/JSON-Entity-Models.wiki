@@ -3,6 +3,9 @@ Animation names in JEMs are important. If your animation names do not match the 
 Format on this page:<br>
 * `animationName`, length of animation in ticks (20 ticks per second) or "loop" if a looping animation - Description of when animation plays
 
+# GeckoLib Mobs
+In Beta 0.2.0 forward, if you are replacing a mob that originally used GeckoLib in the mod it comes from, the original list of animations will be used. In this case, the list of animations here is irrelevant and you will need to consult the source of the original mod. If the mod is open-source, you should be able to find the animation file in the source code and see what the names of the animations are. If it is closed-source, you _may_ be able to decompile it and find the same information. Otherwise, you will have to contact the original mod's author.
+
 # All Mob Animations
 
 * `death`, 20 ticks - Animates the mob dying (replaces the Vanilla falling over animation)
