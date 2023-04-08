@@ -14,7 +14,7 @@ Below is the list of the bone names for the different currently supported mob ty
 <details>
     <summary>Applicable Mobs</summary>
     Unsupported Mobs, Iron Golem, Zombie, Skeleton, Enderman
-<details>
+</details>
 
 * head
 * body
@@ -29,7 +29,7 @@ Below is the list of the bone names for the different currently supported mob ty
 <details>
     <summary>Applicable Mobs</summary>
     Creeper, Sheep, Pig, Cow
-<details>
+</details>
 
 * head
 * leftlegback
