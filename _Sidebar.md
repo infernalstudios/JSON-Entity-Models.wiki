@@ -7,6 +7,7 @@
         <li> <a href="https://github.com/infernalstudios/JSON-Entity-Models/wiki/Models">Models</a> </li>
         <li> <a href="https://github.com/infernalstudios/JSON-Entity-Models/wiki/Textures">Textures</a> </li>
         <li> <a href="https://github.com/infernalstudios/JSON-Entity-Models/wiki/Animations">Animations</a> </li>
+        <li> <a href="https://github.com/infernalstudios/JSON-Entity-Models/wiki/Variants">Variants</a> </li>
     </ul>
 </details>
 
