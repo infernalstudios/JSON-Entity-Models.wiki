@@ -12,6 +12,9 @@
 
 <details>
     <summary>Advanced Topics</summary>
+    <ul>
+        <li> <a href="https://github.com/infernalstudios/JSON-Entity-Models/wiki/Fallback-Animations">Fallback Animations</a> </li>
+    </ul>
 </details>
 
 <h3><a href="https://github.com/infernalstudios/JSON-Entity-Models/wiki/Resource-Packs-for-JEMs">Resource Packs for JEMs</a></h3>
