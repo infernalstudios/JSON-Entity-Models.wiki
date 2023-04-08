@@ -22,7 +22,7 @@ Below is the list of the bone names for the different currently supported mob ty
 * rightarm
 * leftleg
 * rightleg
-* botharms - Only for Enderman, used when holding a block
+* botharms - Only for Enderman, used when holding a block, optional
 * skull - Only for Enderman, top part of the head, raised when aggroed
 
 ## Quadruped Bones
