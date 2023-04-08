@@ -32,10 +32,6 @@ The animation folder structure is very similar to the structure for textures. An
 
 As before, the \<modelName\> must exactly match that of the model file which this animation file is to apply to. Again, any subdirectories are at your discretion. All models must have at least one animation file, or the mod will crash.
 
-# Variants
-
-Adding variants is as simple as adding additional files. If you have more than one model file in any entity's adult or baby folder, those additional models will be used as alternative variants. Since textures and animations are model dependent, texture and animation variants are created by placing additional files in the corresponding model folder within the texture or animation directory. The system will handle the rest!
-
 # Example
 
 <details>
