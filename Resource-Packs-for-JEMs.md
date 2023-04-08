@@ -1,1 +1,7 @@
-Will be updated with packs for JEMs as we find out about them!
+https://www.planetminecraft.com/texture-pack/neko-s-zombie-pals-jems/
+
+https://www.planetminecraft.com/texture-pack/dani-s-livestock-revamp-jems/
+
+https://www.planetminecraft.com/texture-pack/jems-genesis-mob-variants/
+
+https://www.curseforge.com/minecraft/texture-packs/variants
