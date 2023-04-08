@@ -1,11 +1,11 @@
 ### Neko's Zombie Pals
-[![](https://i.imgur.com/aknIFuU.png)](https://www.planetminecraft.com/texture-pack/neko-s-zombie-pals-jems/)
+<a href="https://www.planetminecraft.com/texture-pack/neko-s-zombie-pals-jems/"><img src="https://i.imgur.com/aknIFuU.png" width=750></a>
 
 ### Dani's Livestock Revamp
-[![](https://i.imgur.com/HKWOov8.png)](https://www.planetminecraft.com/texture-pack/dani-s-livestock-revamp-jems/)
+<a href="https://www.planetminecraft.com/texture-pack/dani-s-livestock-revamp-jems/"><img src="https://i.imgur.com/HKWOov8.png" width=750></a>
 
 ### Genesis Mob Variants
-[![](https://i.imgur.com/tdtZLtl.png)](https://www.planetminecraft.com/texture-pack/jems-genesis-mob-variants/)
+<a href="https://www.planetminecraft.com/texture-pack/jems-genesis-mob-variants/"><img src="https://i.imgur.com/tdtZLtl.png" width=750></a>
 
 ### Variants
-[![](https://i.imgur.com/LrKXYro.png)](https://www.curseforge.com/minecraft/texture-packs/variants)
+<a href="https://www.curseforge.com/minecraft/texture-packs/variants"><img src="https://i.imgur.com/LrKXYro.png" width=750></a>
